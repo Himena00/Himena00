@@ -42,6 +42,14 @@ An experimental open-source machine-learning framework exploring the foundations
 
 <sub>Project maturity: Alpha — experimental software, not a drop-in replacement for established ML frameworks.</sub>
 
+### [HimenaDRV — Interactive Developer Portfolio](https://himenadrv.vercel.app)
+
+A TypeScript-first, Next.js portfolio with a procedural 3D orbital-station scene, project briefings, skills and journey pages, and a collection of browser arcade games.
+
+- Live site: [himenadrv.vercel.app](https://himenadrv.vercel.app)
+- Source code: [Himena00/HimenaDRV](https://github.com/Himena00/HimenaDRV)
+- Stack: **TypeScript, React, Next.js, CSS, Three.js**
+
 ## Selected Contributions
 
 Recent merged contributions to [SneppX-ALG](https://github.com/SneppX/sneppx-alg):
